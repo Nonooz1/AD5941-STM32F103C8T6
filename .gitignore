@@ -1,0 +1,17 @@
+# Keil MDK 编译产生的垃圾文件
+/MDK-ARM/Listings/
+/MDK-ARM/Objects/
+*.o
+*.d
+*.crf
+*.htm
+*.dep
+*.lnp
+*.buildlog.htm
+*.map
+*.axf
+*.hex
+*.bin
+
+# 个人配置
+*.uvguix.*

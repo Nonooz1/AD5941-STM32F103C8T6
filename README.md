@@ -1,0 +1,3 @@
+AD5941（BIA-50KHZ）+STM32F103C8T6+BLUE(HC-O5、Baud-230400)
+Measure 1/1min（Use STM32-TIM）
+GP0-PA0(Needed connect pin )
